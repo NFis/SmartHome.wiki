@@ -31,3 +31,52 @@ Welcome to my SmartHome wiki!
    Zigbee door contacts (Xiaomi)
 
    Homematic Gateway CCU31 (connects via 868 MHz to motion detectors, switches, radiator thermostat)
+
+### 4. Software
+* On Synology DS218+:
+
+  Docker with following containers:
+
+  - mosquitto mqtt broker 
+  - zigbee2mqtt connects Zigbee to mqtt broker 
+  - Home Assistant
+
+  These containers are using the external SSD for their configuration, databases, logfiles etc.
+ 
+  The docker configuration is managed via docker-compose (docker-compose.yml).
+
+* Tools
+
+  remote access to DS218:
+
+  - putty with ssh
+
+  mqtt visualization/debugging:
+
+  - MQTT Explorer
+
+  configuration Home Assistant:
+ 
+  - browser
+
+  Visualization Smart home: 
+
+  - browser
+
+  - Home Assistant App (Android and iOS)
+
+  Notification:
+
+  - pushbullet App
+
+  - Home Assistant App
+
+  software development:
+ 
+  - Visual Studio Code with Plugins PlatformIO, yaml, C++, docker-compose
+
+  - Arduino IDE
+  
+
+
+
