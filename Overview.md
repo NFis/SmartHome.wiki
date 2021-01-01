@@ -30,7 +30,7 @@ Welcome to my SmartHome wiki!
 
    Zigbee door contacts (Xiaomi)
 
-   Homematic Gateway CCU31 (connects via 868 MHz to motion detectors, switches, radiator thermostat)
+   Homematic Gateway CCU21 (connects via 868 MHz to motion detectors, switches, radiator thermostat)
 
 ### 4. Software
 * On Synology DS218+:
